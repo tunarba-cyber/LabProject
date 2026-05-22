@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pc\\source\\repos\\Labproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|c:\\users\\pc\\source\\repos\\labproject\\labproject\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|solutionrelative:labproject\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|c:\\users\\pc\\source\\repos\\labproject\\labproject\\appmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|solutionrelative:labproject\\appmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|c:\\users\\pc\\source\\repos\\labproject\\labproject\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|solutionrelative:labproject\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|c:\\users\\pc\\source\\repos\\labproject\\labproject\\book.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|solutionrelative:labproject\\book.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|c:\\users\\pc\\source\\repos\\labproject\\labproject\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|solutionrelative:labproject\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|c:\\users\\pc\\source\\repos\\labproject\\labproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|solutionrelative:labproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|c:\\users\\pc\\source\\repos\\labproject\\labproject\\bookstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5A59E3-0E0D-4092-8533-D5D6292AE35A}|Labproject\\Labproject.csproj|solutionrelative:labproject\\bookstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\Helper.cs",
+              "RelativeDocumentMoniker": "Labproject\\Helper.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\Helper.cs",
+              "RelativeToolTip": "Labproject\\Helper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:37:26.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\BookService.cs",
+              "RelativeDocumentMoniker": "Labproject\\BookService.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\BookService.cs",
+              "RelativeToolTip": "Labproject\\BookService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAB8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:30:17.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book.json",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\Book.json",
+              "RelativeDocumentMoniker": "Labproject\\Book.json",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\Book.json",
+              "RelativeToolTip": "Labproject\\Book.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T15:26:34.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\BookStatus.cs",
+              "RelativeDocumentMoniker": "Labproject\\BookStatus.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\BookStatus.cs",
+              "RelativeToolTip": "Labproject\\BookStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:25:51.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\Book.cs",
+              "RelativeDocumentMoniker": "Labproject\\Book.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\Book.cs",
+              "RelativeToolTip": "Labproject\\Book.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:18:53.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppManagement.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\AppManagement.cs",
+              "RelativeDocumentMoniker": "Labproject\\AppManagement.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\AppManagement.cs",
+              "RelativeToolTip": "Labproject\\AppManagement.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAC8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:07:10.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\Program.cs",
+              "RelativeDocumentMoniker": "Labproject\\Program.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\Labproject\\Labproject\\Program.cs",
+              "RelativeToolTip": "Labproject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:06:32.721Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
